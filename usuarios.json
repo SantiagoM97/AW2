@@ -1,0 +1,13 @@
+[
+{ "id": 1, "nombre": "Juan", "apellido": "Perez", "email": "juan@mail.com", "contraseña": "1234" },
+{ "id": 2, "nombre": "Ana", "apellido": "Gomez", "email": "ana@mail.com", "contraseña": "1234" },
+{ "id": 3, "nombre": "Luis", "apellido": "Martinez", "email": "luis@mail.com", "contraseña": "1234" },
+{ "id": 4, "nombre": "Carla", "apellido": "Lopez", "email": "carla@mail.com", "contraseña": "1234" },
+{ "id": 5, "nombre": "Pedro", "apellido": "Fernandez", "email": "pedro@mail.com", "contraseña": "1234" },
+{ "id": 6, "nombre": "Sofia", "apellido": "Ramirez", "email": "sofia@mail.com", "contraseña": "1234" },
+{ "id": 7, "nombre": "Diego", "apellido": "Torres", "email": "diego@mail.com", "contraseña": "1234" },
+{ "id": 8, "nombre": "Lucia", "apellido": "Sanchez", "email": "lucia@mail.com", "contraseña": "1234" },
+{ "id": 9, "nombre": "Martin", "apellido": "Diaz", "email": "martin@mail.com", "contraseña": "1234" },
+{ "id": 10, "nombre": "Valeria", "apellido": "Castro", "email": "valeria@mail.com", "contraseña": "1234" }
+]
+
